@@ -24,7 +24,7 @@ These projects may not represent my current engineering standards or active deve
 
 > **Looking for my current engineering work?**
 >
-> My active cybersecurity and infrastructure projects are maintained in separate repositories and reflect my current engineering standards. [NET-WATCH](https://github.com/scott-renny/netwatch) is maintained as an active operational project and is intentionally not classified as legacy. This repository exists to preserve the earlier stages of my learning and technical growth.
+ > Current engineering is organized under [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs). NET-WATCH has its own repository; its current operational state has not been revalidated. The original COC program is retained as historical evidence.
 
 ---
 
@@ -138,8 +138,8 @@ Current areas of focus include enterprise-style SOC engineering, infrastructure 
 - 🏗️ Project Atlas
 - 📡 [NET-WATCH](https://github.com/scott-renny/netwatch)
 - 🪖 [Project Hermes](https://github.com/scott-renny/project-hermes)
-- 🐺 [Project Cerberus](https://github.com/scott-renny/project-cerberus-build)
-- ⚔️ [Project Ares](https://github.com/scott-renny/project_ares) — virtual cyber range hosted on Cerberus; no dedicated hardware
+- 🐺 [Project Cerberus](https://github.com/scott-renny/darkstar-main-01)
+- ⚔️ [Project Ares](https://github.com/scott-renny/darkstar-ares) — virtual cyber range hosted on Cerberus; no dedicated hardware
 - ☀️ [Project Apollo](https://github.com/scott-renny/project-apollo)
 
 ---
