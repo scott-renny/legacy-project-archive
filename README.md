@@ -24,7 +24,7 @@ These projects may not represent my current engineering standards or active deve
 
 > **Looking for my current engineering work?**
 >
- > Current engineering is organized under [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs). NET-WATCH has its own repository; its current operational state has not been revalidated. The original COC program is retained as historical evidence.
+> Current engineering is organized under [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs). NET-WATCH has its own repository; its current operational state has not been revalidated. The original COC program is retained as historical evidence.
 
 ---
 
@@ -130,29 +130,32 @@ They provide the foundation for the larger, more advanced cybersecurity and infr
 
 ## 🚀 Current Focus
 
-Current areas of focus include enterprise-style SOC engineering, infrastructure automation, identity and access management, network architecture, security monitoring, threat hunting, digital forensics, and cloud security.
+My current work is organized around DARKSTAR SYSTEMS (infrastructure), DARKSTAR-LABS (hands-on engineering and research), and DARKSTAR-GRC (governance). I prioritize simple, maintainable designs, evidence-based validation and free and open-source infrastructure software.
 
-### Active and Planned Projects
+| Project | Current direction |
+|---|---|
+| [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs) | Successor engineering program |
+| [DARKSTAR-MAIN-01](https://github.com/scott-renny/darkstar-main-01) | Linux workstation; commissioning ongoing |
+| [DARKSTAR-CLOUDS](https://github.com/scott-renny/darkstar-clouds) | Live cloud engineering and local Floci learning lab |
+| [DARKSTAR-MEDIA](https://github.com/scott-renny/darkstar-media) | Household media infrastructure and custom viewing application development |
+| [DARKSTAR-ARES](https://github.com/scott-renny/darkstar-ares) | Planned independent enterprise mini PC Proxmox hosts, multi-OS VMs and future AUTO-01 automation; deployment deferred |
+| [Project Atlas](https://github.com/scott-renny/project-atlas) | Legacy operational host pending successor acceptance |
+| [Governance methodology](https://scott-renny.github.io/governance/) | Public overview of private DARKSTAR-GRC work |
+| [Cyber Operations Center](https://github.com/scott-renny/cyber-operations-center-engineering-program) | Retired predecessor; historical evidence |
 
-- 🛡️ Cyber Operations Center Engineering Program
-- 🏗️ Project Atlas
-- 📡 [NET-WATCH](https://github.com/scott-renny/netwatch)
-- 🪖 [Project Hermes](https://github.com/scott-renny/project-hermes)
-- 🐺 [Project Cerberus](https://github.com/scott-renny/darkstar-main-01)
-- ⚔️ [Project Ares](https://github.com/scott-renny/darkstar-ares) — virtual cyber range hosted on Cerberus; no dedicated hardware
-- ☀️ [Project Apollo](https://github.com/scott-renny/project-apollo)
+[Portfolio](https://scott-renny.github.io/) · [Engineering dashboard](https://scott-renny.github.io/dashboard/) · [Journal](https://scott-renny.github.io/journal/)
 
 ---
 
 ## Repository Status
 
-This repository functions as an index for my legacy engineering projects. Each linked repository remains preserved in its original form as a record of my technical growth.
+This repository functions as an index for my legacy engineering projects. Historical project identities and engineering outcomes are preserved. Documentation may receive accuracy and publication-safety corrections; historical evidence is not proof of current deployment or control effectiveness.
 
 ---
 
 ## License
 
-Each linked project is governed by the license included in its individual repository.
+This index is licensed under the [MIT License](LICENSE). Each linked project is governed by its own license.
 
 ---
 
