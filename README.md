@@ -24,7 +24,7 @@ These projects may not represent my current engineering standards or active deve
 
 > **Looking for my current engineering work?**
 >
-> Current engineering is organized under [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs). NET-WATCH has its own repository; its current operational state has not been revalidated. The original COC program is retained as historical evidence.
+> Current engineering is organized under [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs). NET-WATCH is preserved as historical evidence; its successor is [DARKSTAR-NOSTROMO](https://github.com/scott-renny/darkstar-nostromo). The original COC program is retained as historical evidence.
 
 ---
 
@@ -64,6 +64,7 @@ Each project remains in its original repository with its own documentation, conf
 | 🌐 **Home Lab Network Security** | Ubuntu-based network security architecture using Suricata, WireGuard, Wazuh, hardening, and monitoring | Historical | https://github.com/scott-renny/home-lab-network-security |
 | 🛡️ **Pi-hole DNS Infrastructure** | DNS filtering, network-wide policy enforcement, and infrastructure services | Historical | https://github.com/scott-renny/pihole-dns-infrastructure |
 | 💾 **Backup Infrastructure Lab** | Backup strategy testing, recovery validation, and infrastructure resilience | Historical | https://github.com/scott-renny/backup-lab |
+| **NET-WATCH** | Device discovery, household DNS policy and security telemetry | Superseded by DARKSTAR-NOSTROMO | https://github.com/scott-renny/netwatch |
 | **Cyber Operations Center Engineering Program** | Integrated cybersecurity and infrastructure engineering, operational validation and governance | Retired; superseded by DARKSTAR-LABS | https://github.com/scott-renny/cyber-operations-center-engineering-program |
 
 **Disposition guide:** Historical — preserved for learning and portfolio evidence; Retired — no further active engineering under the original program; Superseded — replaced by an identified successor. Individual legacy projects will be reassessed as their audits are completed. These labels do not imply service shutdown or GitHub archival.
@@ -142,6 +143,7 @@ My current work is organized around DARKSTAR SYSTEMS (infrastructure), DARKSTAR-
 | [DARKSTAR-CLOUDS](https://github.com/scott-renny/darkstar-clouds) | Live cloud engineering and local Floci learning lab |
 | [DARKSTAR-MEDIA](https://github.com/scott-renny/darkstar-media) | Household media infrastructure and custom viewing application development |
 | [DARKSTAR-ARES](https://github.com/scott-renny/darkstar-ares) | Planned independent enterprise mini PC Proxmox hosts, multi-OS VMs and future AUTO-01 automation; deployment deferred |
+| [DARKSTAR-NOSTROMO](https://github.com/scott-renny/darkstar-nostromo) | Network application modernization and redeployment planned |
 | [Project Atlas](https://github.com/scott-renny/project-atlas) | Legacy operational host pending successor acceptance |
 | [Governance methodology](https://scott-renny.github.io/governance/) | Public overview of private DARKSTAR-GRC work |
 | [Cyber Operations Center](https://github.com/scott-renny/cyber-operations-center-engineering-program) | Retired predecessor; historical evidence |
