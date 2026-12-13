@@ -64,7 +64,6 @@ Each project remains in its original repository with its own documentation, conf
 | 🌐 **Home Lab Network Security** | Ubuntu-based network security architecture using Suricata, WireGuard, Wazuh, hardening, and monitoring | Historical | https://github.com/scott-renny/home-lab-network-security |
 | 🛡️ **Pi-hole DNS Infrastructure** | DNS filtering, network-wide policy enforcement, and infrastructure services | Historical | https://github.com/scott-renny/pihole-dns-infrastructure |
 | 💾 **Backup Infrastructure Lab** | Backup strategy testing, recovery validation, and infrastructure resilience | Historical | https://github.com/scott-renny/backup-lab |
-
 | **Cyber Operations Center Engineering Program** | Integrated cybersecurity and infrastructure engineering, operational validation and governance | Retired; superseded by DARKSTAR-LABS | https://github.com/scott-renny/cyber-operations-center-engineering-program |
 
 **Disposition guide:** Historical — preserved for learning and portfolio evidence; Retired — no further active engineering under the original program; Superseded — replaced by an identified successor. Individual legacy projects will be reassessed as their audits are completed. These labels do not imply service shutdown or GitHub archival.
