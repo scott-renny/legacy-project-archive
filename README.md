@@ -24,7 +24,7 @@ These projects may not represent my current engineering standards or active deve
 
 > **Looking for my current engineering work?**
 >
-> Current engineering is organized under [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs). NET-WATCH is preserved as historical evidence; its successor is [DARKSTAR-NOSTROMO](https://github.com/scott-renny/darkstar-nostromo). The original COC program is retained as historical evidence.
+> Current engineering is organized under [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs). NET-WATCH is preserved as historical evidence; its successor is [DARKSTAR-NOSTROMO](https://github.com/scott-renny/darkstar-nostromo). The original COC program is retained as historical evidence. Project Hermes and Project Daedalus were retired December 18, 2026; LT-01 and AUTO-01 own their successor capabilities.
 
 ---
 
@@ -65,6 +65,8 @@ Each project remains in its original repository with its own documentation, conf
 | 🛡️ **Pi-hole DNS Infrastructure** | DNS filtering, network-wide policy enforcement, and infrastructure services | Historical | https://github.com/scott-renny/pihole-dns-infrastructure |
 | 💾 **Backup Infrastructure Lab** | Backup strategy testing, recovery validation, and infrastructure resilience | Historical | https://github.com/scott-renny/backup-lab |
 | **NET-WATCH** | Device discovery, household DNS policy and security telemetry | Superseded by DARKSTAR-NOSTROMO | https://github.com/scott-renny/netwatch |
+| **Project Hermes** | Windows provisioning and maintenance framework | Retired; successor LT-01 | https://github.com/scott-renny/project-hermes |
+| **Project Daedalus** | Historical n8n automation project | Retired by decision; physical shutdown unverified | https://github.com/scott-renny/project-daedalus |
 | **Cyber Operations Center Engineering Program** | Integrated cybersecurity and infrastructure engineering, operational validation and governance | Retired; superseded by DARKSTAR-LABS | https://github.com/scott-renny/cyber-operations-center-engineering-program |
 
 **Disposition guide:** Historical — preserved for learning and portfolio evidence; Retired — no further active engineering under the original program; Superseded — replaced by an identified successor. Individual legacy projects will be reassessed as their audits are completed. These labels do not imply service shutdown or GitHub archival.
@@ -138,7 +140,10 @@ My current work is organized around DARKSTAR SYSTEMS (infrastructure), DARKSTAR-
 
 | Project | Current direction |
 |---|---|
-| [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs) | Successor engineering program |
+| [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs) | Authoritative lab definitions, procedures, validation and sanitized evidence |
+| [DARKSTAR-LT-01](https://github.com/scott-renny/darkstar-lt-01) | Windows endpoint engineering and Hermes successor ownership |
+| [HOST-01](https://github.com/scott-renny/darkstar-labs/blob/main/docs/host-01-scope.md) | Planned consolidated shared homelab services and centralized SOC/security |
+| [AUTO-01](https://github.com/scott-renny/darkstar-labs/blob/main/docs/automation-platform.md) | Planned dedicated orchestration; Kestra Core OSS selected, deployment pending |
 | [DARKSTAR-MAIN-01](https://github.com/scott-renny/darkstar-main-01) | Linux workstation; commissioning ongoing |
 | [DARKSTAR-CLOUDS](https://github.com/scott-renny/darkstar-clouds) | Live cloud engineering and local Floci learning lab |
 | [DARKSTAR-MEDIA](https://github.com/scott-renny/darkstar-media) | Household media infrastructure and custom viewing application development |
